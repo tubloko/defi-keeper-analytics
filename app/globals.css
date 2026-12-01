@@ -1,0 +1,167 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+:root {
+  --bg: #fbfbfa;
+  --fg: #16181d;
+  --muted: #5d6470;
+  --card: #ffffff;
+  --line: #e4e6ea;
+  --accent: #0f7a5c;
+  --accent-soft: #e3f3ed;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1116;
+    --fg: #e7e9ee;
+    --muted: #9aa3b2;
+    --card: #151a21;
+    --line: #262d38;
+    --accent: #43c59e;
+    --accent-soft: #13302a;
+    color-scheme: dark;
+  }
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+@layer base {
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    font-feature-settings: 'tnum' 1;
+  }
+  a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Article typography */
+.prose {
+  max-width: 72ch;
+  font-size: 1.05rem;
+}
+.prose h2 {
+  font-size: 1.45rem;
+  font-weight: 650;
+  margin: 2.2rem 0 0.8rem;
+  letter-spacing: -0.01em;
+}
+.prose h3 {
+  font-size: 1.15rem;
+  font-weight: 620;
+  margin: 1.6rem 0 0.5rem;
+}
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 0.9rem 0;
+}
+.prose ul {
+  list-style: disc;
+  padding-left: 1.3rem;
+}
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.3rem;
+}
+.prose li {
+  margin: 0.3rem 0;
+}
+.prose strong {
+  font-weight: 640;
+}
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--accent-soft);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+.prose blockquote {
+  border-left: 3px solid var(--accent);
+  padding-left: 1rem;
+  color: var(--muted);
+}
+.prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin: 1.2rem 0;
+  max-width: 100%;
+}
+.prose th,
+.prose td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prose th {
+  font-weight: 600;
+  background: var(--card);
+}
+.prose dl dt {
+  font-weight: 620;
+  margin-top: 0.8rem;
+}
+.prose dl dd {
+  margin-left: 1rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.data-table th {
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--line);
+  padding: 0.6rem 0.7rem;
+  white-space: nowrap;
+}
+.data-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.55rem 0.7rem;
+  vertical-align: top;
+}
+.data-table tbody tr:hover {
+  background: var(--accent-soft);
+}
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

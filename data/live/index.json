@@ -1,0 +1,515 @@
+{
+ "updatedAt": "2026-12-01T14:55:09.205Z",
+ "sources": [
+  {
+   "id": "aave-v3-ethereum",
+   "protocol": "Aave V3",
+   "chain": "Ethereum",
+   "explorer": "https://etherscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": null,
+    "addedLastRun": 0
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-11-30T14:55:13.315Z",
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "aave-v3-arbitrum",
+   "protocol": "Aave V3",
+   "chain": "Arbitrum",
+   "explorer": "https://arbiscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": null,
+    "addedLastRun": 2
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-11-30T14:55:33.015Z",
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 1,
+     "repaidUsd": 1001.88,
+     "bonusUsd": 38.22,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0xca5310",
+       "count": 1,
+       "share": 1
+      }
+     ]
+    },
+    "d7": {
+     "count": 2,
+     "repaidUsd": 1111,
+     "bonusUsd": 49.03,
+     "uniqueLiquidators": 2,
+     "top": [
+      {
+       "liquidator": "0xe557a7",
+       "count": 1,
+       "share": 0.5
+      },
+      {
+       "liquidator": "0xca5310",
+       "count": 1,
+       "share": 0.5
+      }
+     ]
+    },
+    "d30": {
+     "count": 2,
+     "repaidUsd": 1111,
+     "bonusUsd": 49.03,
+     "uniqueLiquidators": 2,
+     "top": [
+      {
+       "liquidator": "0xe557a7",
+       "count": 1,
+       "share": 0.5
+      },
+      {
+       "liquidator": "0xca5310",
+       "count": 1,
+       "share": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "aave-v3-base",
+   "protocol": "Aave V3",
+   "chain": "Base",
+   "explorer": "https://basescan.org",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": null,
+    "addedLastRun": 0
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-11-30T14:55:37.078Z",
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "aave-v3-optimism",
+   "protocol": "Aave V3",
+   "chain": "Optimism",
+   "explorer": "https://optimistic.etherscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": null,
+    "addedLastRun": 15
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-11-30T14:55:44.403Z",
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 3,
+     "repaidUsd": 0.00036,
+     "bonusUsd": 0.000018,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0x9f143c",
+       "count": 3,
+       "share": 1
+      }
+     ]
+    },
+    "d7": {
+     "count": 15,
+     "repaidUsd": 0.0028,
+     "bonusUsd": 0.00023,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0x9f143c",
+       "count": 15,
+       "share": 1
+      }
+     ]
+    },
+    "d30": {
+     "count": 15,
+     "repaidUsd": 0.0028,
+     "bonusUsd": 0.00023,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0x9f143c",
+       "count": 15,
+       "share": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "aave-v3-polygon",
+   "protocol": "Aave V3",
+   "chain": "Polygon",
+   "explorer": "https://polygonscan.com",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": null,
+    "addedLastRun": 1
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-11-30T14:55:50.880Z",
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 1,
+     "repaidUsd": 0.000088,
+     "bonusUsd": 0.0000079,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0xff3969",
+       "count": 1,
+       "share": 1
+      }
+     ]
+    },
+    "d30": {
+     "count": 1,
+     "repaidUsd": 0.000088,
+     "bonusUsd": 0.0000079,
+     "uniqueLiquidators": 1,
+     "top": [
+      {
+       "liquidator": "0xff3969",
+       "count": 1,
+       "share": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "kamino-solana",
+   "protocol": "Kamino Lend",
+   "chain": "Solana",
+   "explorer": "https://solscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": "sampled 150 of 669 program transactions this run (lower bound)",
+    "addedLastRun": 0
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-12-01T14:51:07.000Z",
+   "sampled": true,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "marginfi-solana",
+   "protocol": "marginfi",
+   "chain": "Solana",
+   "explorer": "https://solscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": "sampled 150 of 1873 program transactions this run (lower bound)",
+    "addedLastRun": 0
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-12-01T14:34:44.000Z",
+   "sampled": true,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "jupiter-lend-solana",
+   "protocol": "Jupiter Lend",
+   "chain": "Solana",
+   "explorer": "https://solscan.io",
+   "phase": 1,
+   "status": {
+    "state": "ok",
+    "note": "sampled 150 of 1560 program transactions this run (lower bound)",
+    "addedLastRun": 0
+   },
+   "updatedAt": "2026-12-01T14:55:09.205Z",
+   "coverageFrom": "2026-12-01T12:48:59.000Z",
+   "sampled": true,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "navi-sui",
+   "protocol": "NAVI",
+   "chain": "Sui",
+   "explorer": null,
+   "phase": 2,
+   "status": {
+    "state": "planned",
+    "note": "Phase 2: Sui public GraphQL events (LiquidationEvent)"
+   },
+   "updatedAt": null,
+   "coverageFrom": null,
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "suilend-sui",
+   "protocol": "Suilend",
+   "chain": "Sui",
+   "explorer": null,
+   "phase": 2,
+   "status": {
+    "state": "planned",
+    "note": "Phase 2: Sui public GraphQL events (LiquidateEvent)"
+   },
+   "updatedAt": null,
+   "coverageFrom": null,
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "morpho-blue-ethereum",
+   "protocol": "Morpho Blue",
+   "chain": "Ethereum",
+   "explorer": null,
+   "phase": 2,
+   "status": {
+    "state": "planned",
+    "note": "Phase 2: Morpho Liquidate event on Ethereum/Base"
+   },
+   "updatedAt": null,
+   "coverageFrom": null,
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  },
+  {
+   "id": "dolomite-arbitrum",
+   "protocol": "Dolomite",
+   "chain": "Arbitrum",
+   "explorer": null,
+   "phase": 2,
+   "status": {
+    "state": "planned",
+    "note": "Phase 2: Dolomite LogLiquidate event on Arbitrum"
+   },
+   "updatedAt": null,
+   "coverageFrom": null,
+   "sampled": false,
+   "summary": {
+    "d1": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d7": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    },
+    "d30": {
+     "count": 0,
+     "repaidUsd": 0,
+     "bonusUsd": 0,
+     "uniqueLiquidators": 0,
+     "top": []
+    }
+   }
+  }
+ ]
+}
