@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # only for the self-chaining step below
 
 concurrency:
   group: collect-live
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -52,3 +53,16 @@ jobs:
           git commit -m "data: live liquidations $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --autostash
           git push
+
+      # GitHub's scheduler has started no `schedule` run of this repo since it was created (checked 2026-12-02 after
+      # disabling/enabling the workflow). Until it does, the run re-dispatches itself ~55 min after it ends (a
+      # workflow_dispatch sent with GITHUB_TOKEN may start a run). Off unless the repository variable COLLECT_CHAIN
+      # is "on"; stops by itself after 2026-12-31 (review then). Concurrency keeps one run at a time.
+      - name: Chain the next run (scheduler fallback)
+        if: ${{ always() && vars.COLLECT_CHAIN == 'on' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%Y%m%d)" -ge 20270101 ]; then echo "chain ended (after 2026-12-31)"; exit 0; fi
+          sleep 3300
+          gh workflow run collect.yml --repo "$GITHUB_REPOSITORY" --ref main
