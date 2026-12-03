@@ -26,10 +26,15 @@ let scanned = 0;
 for (const d of dirs) {
   for (const f of walk(path.join(ROOT, d))) {
     scanned++;
+    // Next.js splits a page's flight data across several inline `self.__next_f.push([1,"…"])` scripts at
+    // arbitrary offsets, so a string (e.g. an explorer URL) can be cut in two. Rejoin the pieces first: an
+    // address split across two scripts is then still caught, and the tail of a tx hash cut off from its
+    // `/tx/` prefix is not mistaken for a full address (this broke the build on 2026-12-03).
     // Transaction hashes are public and needed for explorer links: allow them only in the
     // `"tx":"…"` data field and in `/tx/…` explorer URLs.
     const text = fs
       .readFileSync(f, 'utf8')
+      .replace(/"\]\)<\/script><script[^>]*>self\.__next_f\.push\(\[1,"/g, '')
       .replace(/(\\?"tx\\?":\\?"|\/tx\/)(0x[0-9a-fA-F]{40,64}|[1-9A-HJ-NP-Za-km-z]{40,90})/g, '$1TXHASH');
     const rel = path.relative(ROOT, f);
     const vendorJs = /[\\/]_next[\\/]static[\\/].*\.js$/.test(f);
