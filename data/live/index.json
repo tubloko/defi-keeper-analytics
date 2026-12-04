@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:14:04.084Z",
+ "updatedAt": "2026-12-04T10:12:25.520Z",
  "sources": [
   {
    "id": "aave-v3-ethereum",
@@ -10,9 +10,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 9
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-11-30T14:55:13.315Z",
    "sampled": false,
    "summary": {
@@ -126,9 +126,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 13
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-11-30T14:55:33.015Z",
    "sampled": false,
    "summary": {
@@ -242,9 +242,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 1
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-11-30T14:55:37.078Z",
    "sampled": false,
    "summary": {
@@ -358,9 +358,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 1
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-11-30T14:55:44.403Z",
    "sampled": false,
    "summary": {
@@ -469,9 +469,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 4
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-11-30T14:55:50.880Z",
    "sampled": false,
    "summary": {
@@ -584,10 +584,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 889 program transactions this run (lower bound)",
+    "note": "sampled 150 of 277 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-12-01T14:51:07.000Z",
    "sampled": true,
    "summary": {
@@ -680,15 +680,15 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 588 program transactions this run (lower bound)",
-    "addedLastRun": 0
+    "note": "sampled 150 of 436 program transactions this run (lower bound)",
+    "addedLastRun": 2
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-12-01T14:34:44.000Z",
    "sampled": true,
    "summary": {
     "d1": {
-     "count": 90,
+     "count": 92,
      "repaidUsd": 0,
      "bonusUsd": 2.44,
      "uniqueLiquidators": 11,
@@ -696,17 +696,17 @@
       {
        "liquidator": "REKTam",
        "count": 32,
-       "share": 0.36
+       "share": 0.35
       },
       {
        "liquidator": "b619Ez",
-       "count": 15,
-       "share": 0.17
+       "count": 17,
+       "share": 0.18
       },
       {
        "liquidator": "ewcjNU",
        "count": 15,
-       "share": 0.17
+       "share": 0.16
       },
       {
        "liquidator": "8pxQnd",
@@ -721,7 +721,7 @@
      ]
     },
     "d7": {
-     "count": 464,
+     "count": 466,
      "repaidUsd": 0,
      "bonusUsd": 176.94,
      "uniqueLiquidators": 15,
@@ -743,8 +743,8 @@
       },
       {
        "liquidator": "b619Ez",
-       "count": 25,
-       "share": 0.05
+       "count": 27,
+       "share": 0.06
       },
       {
        "liquidator": "REKTe1",
@@ -754,7 +754,7 @@
      ]
     },
     "d30": {
-     "count": 464,
+     "count": 466,
      "repaidUsd": 0,
      "bonusUsd": 176.94,
      "uniqueLiquidators": 15,
@@ -776,8 +776,8 @@
       },
       {
        "liquidator": "b619Ez",
-       "count": 25,
-       "share": 0.05
+       "count": 27,
+       "share": 0.06
       },
       {
        "liquidator": "REKTe1",
@@ -797,9 +797,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 2
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-04T09:14:04.084Z",
+   "updatedAt": "2026-12-04T10:12:25.520Z",
    "coverageFrom": "2026-12-01T12:48:59.000Z",
    "sampled": true,
    "summary": {
