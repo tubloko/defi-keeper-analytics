@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:35:43.962Z",
+ "updatedAt": "2026-12-05T12:34:06.795Z",
  "sources": [
   {
    "id": "aave-v3-ethereum",
@@ -10,107 +10,107 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 2
+    "addedLastRun": 602
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-11-30T14:55:13.315Z",
    "sampled": false,
    "summary": {
     "d1": {
-     "count": 1466,
-     "repaidUsd": 165536350.22,
-     "bonusUsd": 4936151.48,
-     "uniqueLiquidators": 93,
+     "count": 2068,
+     "repaidUsd": 236929959.74,
+     "bonusUsd": 7618607.94,
+     "uniqueLiquidators": 105,
      "top": [
       {
        "liquidator": "0xd1c6ac",
-       "count": 184,
-       "share": 0.13
+       "count": 228,
+       "share": 0.11
+      },
+      {
+       "liquidator": "0x2f58c3",
+       "count": 211,
+       "share": 0.1
       },
       {
        "liquidator": "0x2ae6a0",
        "count": 165,
-       "share": 0.11
-      },
-      {
-       "liquidator": "0x9de5fd",
-       "count": 105,
-       "share": 0.07
+       "share": 0.08
       },
       {
        "liquidator": "0x5ec72d",
-       "count": 90,
-       "share": 0.06
+       "count": 113,
+       "share": 0.05
       },
       {
        "liquidator": "0x39a4fd",
-       "count": 90,
-       "share": 0.06
+       "count": 113,
+       "share": 0.05
       }
      ]
     },
     "d7": {
-     "count": 4405,
-     "repaidUsd": 440096624.47,
-     "bonusUsd": 17570544.04,
-     "uniqueLiquidators": 146,
+     "count": 5007,
+     "repaidUsd": 511490233.99,
+     "bonusUsd": 20253000.5,
+     "uniqueLiquidators": 155,
      "top": [
       {
        "liquidator": "0xd1c6ac",
-       "count": 677,
-       "share": 0.15
+       "count": 721,
+       "share": 0.14
       },
       {
        "liquidator": "0x2ae6a0",
        "count": 375,
-       "share": 0.09
+       "share": 0.07
+      },
+      {
+       "liquidator": "0x2f58c3",
+       "count": 372,
+       "share": 0.07
       },
       {
        "liquidator": "0xdaac88",
        "count": 269,
-       "share": 0.06
-      },
-      {
-       "liquidator": "0x5ec72d",
-       "count": 235,
        "share": 0.05
       },
       {
-       "liquidator": "0x2f58c3",
-       "count": 234,
+       "liquidator": "0x5ec72d",
+       "count": 258,
        "share": 0.05
       }
      ]
     },
     "d30": {
-     "count": 4405,
-     "repaidUsd": 440096624.47,
-     "bonusUsd": 17570544.04,
-     "uniqueLiquidators": 146,
+     "count": 5007,
+     "repaidUsd": 511490233.99,
+     "bonusUsd": 20253000.5,
+     "uniqueLiquidators": 155,
      "top": [
       {
        "liquidator": "0xd1c6ac",
-       "count": 677,
-       "share": 0.15
+       "count": 721,
+       "share": 0.14
       },
       {
        "liquidator": "0x2ae6a0",
        "count": 375,
-       "share": 0.09
+       "share": 0.07
+      },
+      {
+       "liquidator": "0x2f58c3",
+       "count": 372,
+       "share": 0.07
       },
       {
        "liquidator": "0xdaac88",
        "count": 269,
-       "share": 0.06
-      },
-      {
-       "liquidator": "0x5ec72d",
-       "count": 235,
        "share": 0.05
       },
       {
-       "liquidator": "0x2f58c3",
-       "count": 234,
+       "liquidator": "0x5ec72d",
+       "count": 258,
        "share": 0.05
       }
      ]
@@ -126,107 +126,107 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 0
+    "addedLastRun": 227
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-11-30T14:55:33.015Z",
    "sampled": false,
    "summary": {
     "d1": {
-     "count": 272,
-     "repaidUsd": 228843.59,
-     "bonusUsd": 14380.58,
-     "uniqueLiquidators": 26,
+     "count": 499,
+     "repaidUsd": 1627122.65,
+     "bonusUsd": 92482.55,
+     "uniqueLiquidators": 38,
      "top": [
       {
        "liquidator": "0xa8fcef",
-       "count": 158,
-       "share": 0.58
+       "count": 172,
+       "share": 0.34
+      },
+      {
+       "liquidator": "0x421035",
+       "count": 48,
+       "share": 0.1
       },
       {
        "liquidator": "0x09a99a",
-       "count": 19,
+       "count": 35,
        "share": 0.07
       },
       {
        "liquidator": "0xd12810",
-       "count": 13,
-       "share": 0.05
+       "count": 34,
+       "share": 0.07
       },
       {
-       "liquidator": "0x395cf3",
-       "count": 13,
+       "liquidator": "0xbf32b7",
+       "count": 25,
        "share": 0.05
-      },
-      {
-       "liquidator": "0xf00004",
-       "count": 11,
-       "share": 0.04
       }
      ]
     },
     "d7": {
-     "count": 3460,
-     "repaidUsd": 14858299.45,
-     "bonusUsd": 1088960.08,
-     "uniqueLiquidators": 77,
+     "count": 3687,
+     "repaidUsd": 16256578.51,
+     "bonusUsd": 1167062.05,
+     "uniqueLiquidators": 81,
      "top": [
       {
        "liquidator": "0xa8fcef",
-       "count": 626,
-       "share": 0.18
-      },
-      {
-       "liquidator": "0xf00004",
-       "count": 543,
-       "share": 0.16
+       "count": 640,
+       "share": 0.17
       },
       {
        "liquidator": "0xd12810",
-       "count": 537,
-       "share": 0.16
+       "count": 558,
+       "share": 0.15
+      },
+      {
+       "liquidator": "0xf00004",
+       "count": 548,
+       "share": 0.15
       },
       {
        "liquidator": "0x545875",
        "count": 329,
-       "share": 0.1
+       "share": 0.09
       },
       {
        "liquidator": "0x001f81",
-       "count": 169,
+       "count": 174,
        "share": 0.05
       }
      ]
     },
     "d30": {
-     "count": 3460,
-     "repaidUsd": 14858299.45,
-     "bonusUsd": 1088960.08,
-     "uniqueLiquidators": 77,
+     "count": 3687,
+     "repaidUsd": 16256578.51,
+     "bonusUsd": 1167062.05,
+     "uniqueLiquidators": 81,
      "top": [
       {
        "liquidator": "0xa8fcef",
-       "count": 626,
-       "share": 0.18
-      },
-      {
-       "liquidator": "0xf00004",
-       "count": 543,
-       "share": 0.16
+       "count": 640,
+       "share": 0.17
       },
       {
        "liquidator": "0xd12810",
-       "count": 537,
-       "share": 0.16
+       "count": 558,
+       "share": 0.15
+      },
+      {
+       "liquidator": "0xf00004",
+       "count": 548,
+       "share": 0.15
       },
       {
        "liquidator": "0x545875",
        "count": 329,
-       "share": 0.1
+       "share": 0.09
       },
       {
        "liquidator": "0x001f81",
-       "count": 169,
+       "count": 174,
        "share": 0.05
       }
      ]
@@ -242,108 +242,108 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 14
+    "addedLastRun": 361
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-11-30T14:55:37.078Z",
    "sampled": false,
    "summary": {
     "d1": {
-     "count": 486,
-     "repaidUsd": 1153090.02,
-     "bonusUsd": 56074.73,
-     "uniqueLiquidators": 47,
+     "count": 847,
+     "repaidUsd": 1711083.03,
+     "bonusUsd": 84850.71,
+     "uniqueLiquidators": 53,
      "top": [
       {
        "liquidator": "0xa8fcef",
-       "count": 120,
-       "share": 0.25
+       "count": 282,
+       "share": 0.33
       },
       {
        "liquidator": "0x1da8f0",
        "count": 79,
-       "share": 0.16
+       "share": 0.09
       },
       {
        "liquidator": "0x9296c0",
        "count": 54,
-       "share": 0.11
-      },
-      {
-       "liquidator": "0x840769",
-       "count": 31,
        "share": 0.06
       },
       {
-       "liquidator": "0xaec993",
-       "count": 18,
+       "liquidator": "0xc1e8df",
+       "count": 34,
+       "share": 0.04
+      },
+      {
+       "liquidator": "0x6f688a",
+       "count": 32,
        "share": 0.04
       }
      ]
     },
     "d7": {
-     "count": 2460,
-     "repaidUsd": 13751113.62,
-     "bonusUsd": 525120.96,
-     "uniqueLiquidators": 103,
+     "count": 2821,
+     "repaidUsd": 14309106.63,
+     "bonusUsd": 553896.94,
+     "uniqueLiquidators": 109,
      "top": [
       {
        "liquidator": "0xd12810",
-       "count": 485,
-       "share": 0.2
+       "count": 507,
+       "share": 0.18
+      },
+      {
+       "liquidator": "0xa8fcef",
+       "count": 364,
+       "share": 0.13
       },
       {
        "liquidator": "0x1da8f0",
        "count": 303,
-       "share": 0.12
-      },
-      {
-       "liquidator": "0xa8fcef",
-       "count": 202,
-       "share": 0.08
+       "share": 0.11
       },
       {
        "liquidator": "0xf00004",
        "count": 182,
-       "share": 0.07
+       "share": 0.06
       },
       {
        "liquidator": "0xa00004",
-       "count": 150,
-       "share": 0.06
+       "count": 151,
+       "share": 0.05
       }
      ]
     },
     "d30": {
-     "count": 2460,
-     "repaidUsd": 13751113.62,
-     "bonusUsd": 525120.96,
-     "uniqueLiquidators": 103,
+     "count": 2821,
+     "repaidUsd": 14309106.63,
+     "bonusUsd": 553896.94,
+     "uniqueLiquidators": 109,
      "top": [
       {
        "liquidator": "0xd12810",
-       "count": 485,
-       "share": 0.2
+       "count": 507,
+       "share": 0.18
+      },
+      {
+       "liquidator": "0xa8fcef",
+       "count": 364,
+       "share": 0.13
       },
       {
        "liquidator": "0x1da8f0",
        "count": 303,
-       "share": 0.12
-      },
-      {
-       "liquidator": "0xa8fcef",
-       "count": 202,
-       "share": 0.08
+       "share": 0.11
       },
       {
        "liquidator": "0xf00004",
        "count": 182,
-       "share": 0.07
+       "share": 0.06
       },
       {
        "liquidator": "0xa00004",
-       "count": 150,
-       "share": 0.06
+       "count": 151,
+       "share": 0.05
       }
      ]
     }
@@ -358,108 +358,108 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 0
+    "addedLastRun": 125
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-11-30T14:55:44.403Z",
    "sampled": false,
    "summary": {
     "d1": {
-     "count": 115,
-     "repaidUsd": 54611.27,
-     "bonusUsd": 3665.3,
-     "uniqueLiquidators": 9,
+     "count": 240,
+     "repaidUsd": 179435.76,
+     "bonusUsd": 12290.66,
+     "uniqueLiquidators": 14,
      "top": [
       {
        "liquidator": "0x65689d",
-       "count": 81,
-       "share": 0.7
-      },
-      {
-       "liquidator": "0xcfbef4",
-       "count": 12,
-       "share": 0.1
+       "count": 124,
+       "share": 0.52
       },
       {
        "liquidator": "0x8b3ada",
-       "count": 9,
+       "count": 27,
+       "share": 0.11
+      },
+      {
+       "liquidator": "0x80688f",
+       "count": 25,
+       "share": 0.1
+      },
+      {
+       "liquidator": "0xcfbef4",
+       "count": 18,
        "share": 0.08
       },
       {
-       "liquidator": "0xfd132b",
-       "count": 6,
-       "share": 0.05
-      },
-      {
-       "liquidator": "0xe2c258",
-       "count": 2,
-       "share": 0.02
+       "liquidator": "0xa8fcef",
+       "count": 17,
+       "share": 0.07
       }
      ]
     },
     "d7": {
-     "count": 1334,
-     "repaidUsd": 958610.88,
-     "bonusUsd": 66098.02,
-     "uniqueLiquidators": 49,
+     "count": 1459,
+     "repaidUsd": 1083435.37,
+     "bonusUsd": 74723.38,
+     "uniqueLiquidators": 51,
      "top": [
       {
-       "liquidator": "0x9f143c",
-       "count": 214,
-       "share": 0.16
+       "liquidator": "0x65689d",
+       "count": 256,
+       "share": 0.18
       },
       {
        "liquidator": "0x8b3ada",
-       "count": 214,
+       "count": 232,
        "share": 0.16
       },
       {
-       "liquidator": "0x65689d",
-       "count": 213,
-       "share": 0.16
+       "liquidator": "0x9f143c",
+       "count": 214,
+       "share": 0.15
       },
       {
        "liquidator": "0x80688f",
-       "count": 142,
+       "count": 166,
        "share": 0.11
       },
       {
        "liquidator": "0xf00004",
-       "count": 118,
-       "share": 0.09
+       "count": 122,
+       "share": 0.08
       }
      ]
     },
     "d30": {
-     "count": 1334,
-     "repaidUsd": 958610.88,
-     "bonusUsd": 66098.02,
-     "uniqueLiquidators": 49,
+     "count": 1459,
+     "repaidUsd": 1083435.37,
+     "bonusUsd": 74723.38,
+     "uniqueLiquidators": 51,
      "top": [
       {
-       "liquidator": "0x9f143c",
-       "count": 214,
-       "share": 0.16
+       "liquidator": "0x65689d",
+       "count": 256,
+       "share": 0.18
       },
       {
        "liquidator": "0x8b3ada",
-       "count": 214,
+       "count": 232,
        "share": 0.16
       },
       {
-       "liquidator": "0x65689d",
-       "count": 213,
-       "share": 0.16
+       "liquidator": "0x9f143c",
+       "count": 214,
+       "share": 0.15
       },
       {
        "liquidator": "0x80688f",
-       "count": 142,
+       "count": 166,
        "share": 0.11
       },
       {
        "liquidator": "0xf00004",
-       "count": 118,
-       "share": 0.09
+       "count": 122,
+       "share": 0.08
       }
      ]
     }
@@ -474,107 +474,107 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 0
+    "addedLastRun": 233
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-11-30T14:55:50.880Z",
    "sampled": false,
    "summary": {
     "d1": {
-     "count": 1324,
-     "repaidUsd": 2042638.73,
-     "bonusUsd": 188793.62,
-     "uniqueLiquidators": 48,
+     "count": 1557,
+     "repaidUsd": 3088827.32,
+     "bonusUsd": 258898.61,
+     "uniqueLiquidators": 49,
      "top": [
       {
        "liquidator": "0xc37184",
-       "count": 664,
-       "share": 0.5
+       "count": 671,
+       "share": 0.43
       },
       {
        "liquidator": "0x5d294e",
-       "count": 145,
-       "share": 0.11
-      },
-      {
-       "liquidator": "0xa8fcef",
-       "count": 82,
-       "share": 0.06
+       "count": 201,
+       "share": 0.13
       },
       {
        "liquidator": "0x705dfa",
-       "count": 77,
+       "count": 124,
+       "share": 0.08
+      },
+      {
+       "liquidator": "0xa8fcef",
+       "count": 96,
        "share": 0.06
       },
       {
-       "liquidator": "0x83379b",
-       "count": 64,
+       "liquidator": "0xf00004",
+       "count": 80,
        "share": 0.05
       }
      ]
     },
     "d7": {
-     "count": 4599,
-     "repaidUsd": 7832781.05,
-     "bonusUsd": 628077.33,
-     "uniqueLiquidators": 81,
+     "count": 4832,
+     "repaidUsd": 8878969.64,
+     "bonusUsd": 698182.32,
+     "uniqueLiquidators": 82,
      "top": [
       {
        "liquidator": "0xc37184",
-       "count": 1305,
-       "share": 0.28
+       "count": 1312,
+       "share": 0.27
       },
       {
        "liquidator": "0x705dfa",
-       "count": 595,
+       "count": 642,
        "share": 0.13
       },
       {
        "liquidator": "0x5d294e",
-       "count": 583,
+       "count": 639,
        "share": 0.13
       },
       {
        "liquidator": "0xa6c639",
-       "count": 487,
-       "share": 0.11
+       "count": 503,
+       "share": 0.1
       },
       {
        "liquidator": "0x83379b",
-       "count": 455,
+       "count": 466,
        "share": 0.1
       }
      ]
     },
     "d30": {
-     "count": 4599,
-     "repaidUsd": 7832781.05,
-     "bonusUsd": 628077.33,
-     "uniqueLiquidators": 81,
+     "count": 4832,
+     "repaidUsd": 8878969.64,
+     "bonusUsd": 698182.32,
+     "uniqueLiquidators": 82,
      "top": [
       {
        "liquidator": "0xc37184",
-       "count": 1305,
-       "share": 0.28
+       "count": 1312,
+       "share": 0.27
       },
       {
        "liquidator": "0x705dfa",
-       "count": 595,
+       "count": 642,
        "share": 0.13
       },
       {
        "liquidator": "0x5d294e",
-       "count": 583,
+       "count": 639,
        "share": 0.13
       },
       {
        "liquidator": "0xa6c639",
-       "count": 487,
-       "share": 0.11
+       "count": 503,
+       "share": 0.1
       },
       {
        "liquidator": "0x83379b",
-       "count": 455,
+       "count": 466,
        "share": 0.1
       }
      ]
@@ -589,10 +589,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 762 program transactions this run (lower bound)",
+    "note": "sampled 150 of 201 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-12-01T14:51:07.000Z",
    "sampled": true,
    "summary": {
@@ -679,109 +679,109 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 479 program transactions this run (lower bound)",
-    "addedLastRun": 0
+    "note": "sampled 150 of 789 program transactions this run (lower bound)",
+    "addedLastRun": 74
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-12-01T14:34:44.000Z",
    "sampled": true,
    "summary": {
     "d1": {
-     "count": 93,
+     "count": 167,
      "repaidUsd": 0,
-     "bonusUsd": 3.15,
+     "bonusUsd": 0.95,
      "uniqueLiquidators": 10,
      "top": [
       {
        "liquidator": "REKTam",
-       "count": 63,
-       "share": 0.68
+       "count": 92,
+       "share": 0.55
       },
       {
        "liquidator": "b619Ez",
-       "count": 8,
-       "share": 0.09
+       "count": 44,
+       "share": 0.26
+      },
+      {
+       "liquidator": "evaSkf",
+       "count": 10,
+       "share": 0.06
       },
       {
        "liquidator": "Cr6vUm",
-       "count": 7,
-       "share": 0.08
+       "count": 9,
+       "share": 0.05
       },
       {
        "liquidator": "REKTe1",
        "count": 4,
-       "share": 0.04
-      },
-      {
-       "liquidator": "vmEDq6",
-       "count": 3,
-       "share": 0.03
+       "share": 0.02
       }
      ]
     },
     "d7": {
-     "count": 1219,
+     "count": 1293,
      "repaidUsd": 0,
-     "bonusUsd": 299.13,
+     "bonusUsd": 296.93,
      "uniqueLiquidators": 24,
      "top": [
       {
        "liquidator": "REKTam",
-       "count": 493,
+       "count": 522,
        "share": 0.4
       },
       {
        "liquidator": "b619Ez",
-       "count": 218,
-       "share": 0.18
+       "count": 254,
+       "share": 0.2
       },
       {
        "liquidator": "ewcjNU",
        "count": 122,
-       "share": 0.1
+       "share": 0.09
       },
       {
        "liquidator": "Cr6vUm",
-       "count": 90,
+       "count": 92,
        "share": 0.07
       },
       {
        "liquidator": "8pxQnd",
        "count": 58,
-       "share": 0.05
+       "share": 0.04
       }
      ]
     },
     "d30": {
-     "count": 1219,
+     "count": 1293,
      "repaidUsd": 0,
-     "bonusUsd": 299.13,
+     "bonusUsd": 296.93,
      "uniqueLiquidators": 24,
      "top": [
       {
        "liquidator": "REKTam",
-       "count": 493,
+       "count": 522,
        "share": 0.4
       },
       {
        "liquidator": "b619Ez",
-       "count": 218,
-       "share": 0.18
+       "count": 254,
+       "share": 0.2
       },
       {
        "liquidator": "ewcjNU",
        "count": 122,
-       "share": 0.1
+       "share": 0.09
       },
       {
        "liquidator": "Cr6vUm",
-       "count": 90,
+       "count": 92,
        "share": 0.07
       },
       {
        "liquidator": "8pxQnd",
        "count": 58,
-       "share": 0.05
+       "share": 0.04
       }
      ]
     }
@@ -795,109 +795,109 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 186 program transactions this run (lower bound)",
-    "addedLastRun": 0
+    "note": null,
+    "addedLastRun": 19
    },
-   "updatedAt": "2026-12-05T11:35:43.962Z",
+   "updatedAt": "2026-12-05T12:34:06.795Z",
    "coverageFrom": "2026-12-01T12:48:59.000Z",
    "sampled": true,
    "summary": {
     "d1": {
-     "count": 17,
+     "count": 36,
      "repaidUsd": 0,
-     "bonusUsd": 25.92,
-     "uniqueLiquidators": 7,
+     "bonusUsd": 182.14,
+     "uniqueLiquidators": 10,
      "top": [
       {
        "liquidator": "4XBqVi",
-       "count": 8,
-       "share": 0.47
+       "count": 12,
+       "share": 0.33
+      },
+      {
+       "liquidator": "BkbtvE",
+       "count": 6,
+       "share": 0.17
       },
       {
        "liquidator": "77NfJL",
-       "count": 4,
-       "share": 0.24
+       "count": 5,
+       "share": 0.14
       },
       {
-       "liquidator": "BULLSy",
-       "count": 1,
-       "share": 0.06
+       "liquidator": "ewcjNU",
+       "count": 3,
+       "share": 0.08
       },
       {
-       "liquidator": "b619Ez",
-       "count": 1,
-       "share": 0.06
-      },
-      {
-       "liquidator": "LionX7",
-       "count": 1,
-       "share": 0.06
+       "liquidator": "shakRD",
+       "count": 3,
+       "share": 0.08
       }
      ]
     },
     "d7": {
-     "count": 198,
+     "count": 217,
      "repaidUsd": 0,
-     "bonusUsd": 3608.18,
+     "bonusUsd": 3764.4,
      "uniqueLiquidators": 31,
      "top": [
       {
        "liquidator": "b619Ez",
-       "count": 58,
-       "share": 0.29
+       "count": 59,
+       "share": 0.27
       },
       {
        "liquidator": "shakRD",
-       "count": 32,
+       "count": 35,
        "share": 0.16
       },
       {
        "liquidator": "ewcjNU",
-       "count": 15,
+       "count": 17,
        "share": 0.08
       },
       {
-       "liquidator": "LionX7",
-       "count": 11,
+       "liquidator": "4XBqVi",
+       "count": 13,
        "share": 0.06
       },
       {
-       "liquidator": "96t3PX",
-       "count": 10,
-       "share": 0.05
+       "liquidator": "LionX7",
+       "count": 12,
+       "share": 0.06
       }
      ]
     },
     "d30": {
-     "count": 198,
+     "count": 217,
      "repaidUsd": 0,
-     "bonusUsd": 3608.18,
+     "bonusUsd": 3764.4,
      "uniqueLiquidators": 31,
      "top": [
       {
        "liquidator": "b619Ez",
-       "count": 58,
-       "share": 0.29
+       "count": 59,
+       "share": 0.27
       },
       {
        "liquidator": "shakRD",
-       "count": 32,
+       "count": 35,
        "share": 0.16
       },
       {
        "liquidator": "ewcjNU",
-       "count": 15,
+       "count": 17,
        "share": 0.08
       },
       {
-       "liquidator": "LionX7",
-       "count": 11,
+       "liquidator": "4XBqVi",
+       "count": 13,
        "share": 0.06
       },
       {
-       "liquidator": "96t3PX",
-       "count": 10,
-       "share": 0.05
+       "liquidator": "LionX7",
+       "count": 12,
+       "share": 0.06
       }
      ]
     }
