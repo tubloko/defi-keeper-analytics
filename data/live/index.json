@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T21:25:34.487Z",
+ "updatedAt": "2026-12-05T22:23:51.955Z",
  "sources": [
   {
    "id": "aave-v3-ethereum",
@@ -10,9 +10,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 7
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-11-30T14:55:13.315Z",
    "sampled": false,
    "summary": {
@@ -128,7 +128,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-11-30T14:55:33.015Z",
    "sampled": false,
    "summary": {
@@ -242,9 +242,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 6
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-11-30T14:55:37.078Z",
    "sampled": false,
    "summary": {
@@ -360,7 +360,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-11-30T14:55:44.403Z",
    "sampled": false,
    "summary": {
@@ -476,7 +476,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-11-30T14:55:50.880Z",
    "sampled": false,
    "summary": {
@@ -589,10 +589,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 643 program transactions this run (lower bound)",
+    "note": "sampled 150 of 639 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-12-01T14:51:07.000Z",
    "sampled": true,
    "summary": {
@@ -679,10 +679,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 376 program transactions this run (lower bound)",
+    "note": "sampled 150 of 382 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-12-01T14:34:44.000Z",
    "sampled": true,
    "summary": {
@@ -795,10 +795,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 153 program transactions this run (lower bound)",
+    "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-05T21:25:34.487Z",
+   "updatedAt": "2026-12-05T22:23:51.955Z",
    "coverageFrom": "2026-12-01T12:48:59.000Z",
    "sampled": true,
    "summary": {
