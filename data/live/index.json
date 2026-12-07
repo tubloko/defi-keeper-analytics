@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T19:00:31.434Z",
+ "updatedAt": "2026-12-07T19:58:31.646Z",
  "sources": [
   {
    "id": "aave-v3-ethereum",
@@ -12,7 +12,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-11-30T14:55:13.315Z",
    "sampled": false,
    "summary": {
@@ -108,7 +108,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-11-30T14:55:33.015Z",
    "sampled": false,
    "summary": {
@@ -204,7 +204,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-11-30T14:55:37.078Z",
    "sampled": false,
    "summary": {
@@ -305,7 +305,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-11-30T14:55:44.403Z",
    "sampled": false,
    "summary": {
@@ -416,7 +416,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-11-30T14:55:50.880Z",
    "sampled": false,
    "summary": {
@@ -529,10 +529,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 942 program transactions this run (lower bound)",
+    "note": "sampled 150 of 1083 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-12-01T14:51:07.000Z",
    "sampled": true,
    "summary": {
@@ -619,10 +619,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 499 program transactions this run (lower bound)",
+    "note": "sampled 150 of 471 program transactions this run (lower bound)",
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-12-01T14:34:44.000Z",
    "sampled": true,
    "summary": {
@@ -738,7 +738,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-07T19:00:31.434Z",
+   "updatedAt": "2026-12-07T19:58:31.646Z",
    "coverageFrom": "2026-12-01T12:48:59.000Z",
    "sampled": true,
    "summary": {
