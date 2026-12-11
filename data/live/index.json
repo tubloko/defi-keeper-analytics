@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:56:23.878Z",
+ "updatedAt": "2026-12-11T08:53:38.235Z",
  "sources": [
   {
    "id": "aave-v3-ethereum",
@@ -10,9 +10,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 1
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-11-30T14:55:13.315Z",
    "sampled": false,
    "summary": {
@@ -111,9 +111,9 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 1
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-11-30T14:55:33.015Z",
    "sampled": false,
    "summary": {
@@ -209,7 +209,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-11-30T14:55:37.078Z",
    "sampled": false,
    "summary": {
@@ -299,7 +299,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-11-30T14:55:44.403Z",
    "sampled": false,
    "summary": {
@@ -395,7 +395,7 @@
     "note": null,
     "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-11-30T14:55:50.880Z",
    "sampled": false,
    "summary": {
@@ -482,10 +482,10 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 1167 program transactions this run (lower bound)",
-    "addedLastRun": 1
+    "note": "sampled 150 of 986 program transactions this run (lower bound)",
+    "addedLastRun": 0
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-12-01T14:51:07.000Z",
    "sampled": true,
    "summary": {
@@ -563,43 +563,43 @@
    "phase": 1,
    "status": {
     "state": "ok",
-    "note": "sampled 150 of 316 program transactions this run (lower bound)",
-    "addedLastRun": 7
+    "note": "sampled 150 of 273 program transactions this run (lower bound)",
+    "addedLastRun": 1
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-12-01T14:34:44.000Z",
    "sampled": true,
    "summary": {
     "d1": {
-     "count": 23,
+     "count": 24,
      "repaidUsd": 0,
      "bonusUsd": -0.07,
      "uniqueLiquidators": 4,
      "top": [
       {
        "liquidator": "Frt7qG",
-       "count": 14,
-       "share": 0.61
+       "count": 15,
+       "share": 0.63
       },
       {
        "liquidator": "b619Ez",
        "count": 5,
-       "share": 0.22
+       "share": 0.21
       },
       {
        "liquidator": "REKTam",
        "count": 2,
-       "share": 0.09
+       "share": 0.08
       },
       {
        "liquidator": "vmEDq6",
        "count": 2,
-       "share": 0.09
+       "share": 0.08
       }
      ]
     },
     "d7": {
-     "count": 374,
+     "count": 375,
      "repaidUsd": 0,
      "bonusUsd": 2.84,
      "uniqueLiquidators": 16,
@@ -621,7 +621,7 @@
       },
       {
        "liquidator": "Frt7qG",
-       "count": 34,
+       "count": 35,
        "share": 0.09
       },
       {
@@ -632,7 +632,7 @@
      ]
     },
     "d30": {
-     "count": 1500,
+     "count": 1501,
      "repaidUsd": 0,
      "bonusUsd": 298.82,
      "uniqueLiquidators": 26,
@@ -675,88 +675,88 @@
    "status": {
     "state": "ok",
     "note": null,
-    "addedLastRun": 2
+    "addedLastRun": 5
    },
-   "updatedAt": "2026-12-11T07:56:23.878Z",
+   "updatedAt": "2026-12-11T08:53:38.235Z",
    "coverageFrom": "2026-12-01T12:48:59.000Z",
    "sampled": true,
    "summary": {
     "d1": {
-     "count": 25,
+     "count": 30,
      "repaidUsd": 0,
-     "bonusUsd": 57.28,
+     "bonusUsd": 75.6,
      "uniqueLiquidators": 11,
      "top": [
       {
-       "liquidator": "BkbtvE",
-       "count": 6,
-       "share": 0.24
+       "liquidator": "911HDr",
+       "count": 8,
+       "share": 0.27
       },
       {
-       "liquidator": "911HDr",
-       "count": 5,
+       "liquidator": "BkbtvE",
+       "count": 6,
        "share": 0.2
       },
       {
        "liquidator": "REKTam",
-       "count": 3,
-       "share": 0.12
+       "count": 4,
+       "share": 0.13
       },
       {
        "liquidator": "77NfJL",
        "count": 2,
-       "share": 0.08
+       "share": 0.07
       },
       {
        "liquidator": "LionX7",
        "count": 2,
-       "share": 0.08
+       "share": 0.07
       }
      ]
     },
     "d7": {
-     "count": 92,
+     "count": 97,
      "repaidUsd": 0,
-     "bonusUsd": 372.24,
+     "bonusUsd": 390.56,
      "uniqueLiquidators": 18,
      "top": [
       {
        "liquidator": "BkbtvE",
        "count": 14,
-       "share": 0.15
+       "share": 0.14
       },
       {
        "liquidator": "4XBqVi",
        "count": 13,
-       "share": 0.14
+       "share": 0.13
+      },
+      {
+       "liquidator": "911HDr",
+       "count": 10,
+       "share": 0.1
       },
       {
        "liquidator": "77NfJL",
        "count": 9,
-       "share": 0.1
+       "share": 0.09
       },
       {
-       "liquidator": "911HDr",
+       "liquidator": "REKTam",
        "count": 7,
-       "share": 0.08
-      },
-      {
-       "liquidator": "shakRD",
-       "count": 6,
        "share": 0.07
       }
      ]
     },
     "d30": {
-     "count": 273,
+     "count": 278,
      "repaidUsd": 0,
-     "bonusUsd": 3954.5,
+     "bonusUsd": 3972.82,
      "uniqueLiquidators": 35,
      "top": [
       {
        "liquidator": "b619Ez",
        "count": 59,
-       "share": 0.22
+       "share": 0.21
       },
       {
        "liquidator": "shakRD",
@@ -765,13 +765,13 @@
       },
       {
        "liquidator": "ewcjNU",
-       "count": 19,
+       "count": 20,
        "share": 0.07
       },
       {
        "liquidator": "BkbtvE",
        "count": 18,
-       "share": 0.07
+       "share": 0.06
       },
       {
        "liquidator": "LionX7",
